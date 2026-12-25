@@ -29,6 +29,14 @@ The ordered physical PCB retains the V1.6 silkscreen. V1.7 identifies the subseq
 
 The module reports ADC center, peak-to-peak activity, learned baseline, delta, filtered level, peak hold, event and pulse counts. The antenna principally responds to electric-field coupling; it is not a magnetometer or a four-direction sensor.
 
+## Working prototype — near-field test
+
+![ESP32-S3 and ATtiny85 I2C E-field detector during near-field testing](esp32_emf_i2c_detector_near_field_test.webp)
+
+The assembled ATtiny85 sensor communicates with the ESP32-S3 host over I2C during experimental near-field testing. The display shows the PHASMA test interface responding to detected electrical activity; displayed field-strength estimates are not independently calibrated measurements.
+
+
+
 ## Downloads
 
 - [Complete builder and developer package](PHASMA_EField_ATtiny85_v1.0.0_RC2.zip) — extract the archive to access the editable KiCad PCB, firmware, ESP32 examples, build guide, BOM, netlist, I²C reference and verification report.

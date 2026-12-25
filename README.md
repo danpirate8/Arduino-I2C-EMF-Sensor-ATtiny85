@@ -45,4 +45,6 @@ This is a non-contact experimental sensor, not a certified field-strength meter 
 
 https://www.sandiegohaunted.com/
 
+Follow [San Diego Haunted on Facebook](https://www.facebook.com/SanDiegoHaunted) for project updates.
+
 Initial public release candidate; license and physical validation pending.
